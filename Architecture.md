@@ -47,7 +47,7 @@ On top of that, different engineers have different opinions when it comes to how
 Should you use semicolons? How about trailing commas? How many characters per line is too much? 
 Taking the time out to consciously make these decisions slows engineers down from actually developing meaningful code.
 
-In comes `eslint` and `prettier`. These are `Node.js` libraries that allow engineers to make a conscious decision once on how they want the code to be formatted. After that, everything is formatted automatically via a `npm`/`yarn` script, or on file save using a VSCode extension.
+In comes `eslint` and `prettier`. These are `Node.js` libraries that allow engineers to make a conscious decision on how they want the code to be formatted once. After that, everything is formatted automatically via a `npm`/`yarn` script, or on file save using a `VSCode` extension.
 
 What if you don't want to make all of the decisions yourself? You can use industry standard presets. Some really common presets include Airbnb, Google, and Facebook.
 
@@ -70,7 +70,8 @@ We'll let you decide which build system you'll use, but the Ihsan Software Syste
 
 ## GitHub Actions
 GitHub provides a way to automate any sort of action that occurs on the repository for free using GitHub Actions. 
-Actions include staring the repo, creating an issue, adding a new egineer to the team, creating a branch, pushing code to a specific branch, creating a release, etc.
+Actions include staring the repo, creating an issue, adding a new engineer to the team, creating a branch, pushing code to a specific branch, creating a release, etc.
+
 You can define a `yaml` file that will listen to these sorts of actions, and then perform a list of steps defined in the job. These files should live in a specific directory of the repository: `.github/workflows/**.yaml`.
 
 We are currently using GitHub Actions for CI: Continuous Integration.
