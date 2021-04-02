@@ -43,9 +43,12 @@ There are ways built into React and Redux to solve the first problem, but the se
 ## Eslint + Prettier
 One of the biggest problems that decreases coding efficiency is trying to understand what code written by another engineer is doing. This becomes even more difficult when the formatting of the code isn't great. 
 
-On top of that, different engineers have different opinions when it comes to how code should be formatted. Should you use semicolons? How about trailing commas? How many characters per line is too much? Taking the time out to consciously make these decisions slows engineers down from actually developing meaningful code. What if you don't want to make all of the decisions yourself? You can use presets that are basically industry standards. Some really common presets include Airbnb, Google, and Facebook.
+On top of that, different engineers have different opinions when it comes to how code should be formatted. Should you use semicolons? How about trailing commas? How many characters per line is too much? Taking the time out to consciously make these decisions slows engineers down from actually developing meaningful code. 
+What if you don't want to make all of the decisions yourself? You can use presets that are basically industry standards. Some really common presets include Airbnb, Google, and Facebook.
 
 In comes `eslint` and `prettier`. These are `Node.js` libraries that allow engineers to make a conscious decision once on how they want the code to be formatted. After that, everything is formatted automatically via a `npm`/`yarn` script, or on file save using a VSCode extension.
+
+In the end, formatting rules like `eslint` and `prettier` don't only help make code more readable. They also help prevent really silly bugs that are common in JavaScript, like using a variable before it's defined, changing the value of a `const` variable, and more.
 
 ## Build
 
