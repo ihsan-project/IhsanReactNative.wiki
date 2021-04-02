@@ -1,4 +1,4 @@
-# React Native
+## React Native
 
 [React Native](https://reactnative.dev/) can produce applications that cover the entire mobile market by building for both iOS and Android. It's been in the industry for a while and has been a vetted stable platform that competes well with the native counterparts. 
 
@@ -13,7 +13,7 @@ React Native shines when you:
 - Need to build a lot of screens. Javascript and React make building out screens and navigation much easier than native coding. This is not as true for Android. Android's UI system is similar to HTML (but uses XML) so you can build screens in Android very fast too.
 - Have limited developers. Having a single language (Javascript/Typescript) between all your applications (backend, mobile, web) makes it possible for a person to create an entire software system by themselves.
 
-# Typescript
+## TypeScript
 
 Naked javascript is fine for web development. The language and the browser take care of a lot of computer science stuff behind the scenes, and so developers don't have to worry so much about:
 - types
@@ -24,7 +24,7 @@ When one of those things is still violated by the developer, the browser hides t
 
 [Typescript](https://www.typescriptlang.org/) helps shore up Javascripts biggest hole: type integrity, which is essential for proper memory management on an [embedded system](https://en.wikipedia.org/wiki/Embedded_system). It does add a significant more overhead and boilerplate to the codebase, but we've had experience in React Native applications without type checking, it was not good. It becomes an essential need once the crashes start to happen and it becomes a nightmare to debug.
 
-# Redux
+## Redux
 
 In any front-end application, one of the biggest problems to solve is called [data binding](https://en.wikipedia.org/wiki/Data_binding). Code becomes spaghetti and hard to maintain really quickly without a data-binding framework. 
 
@@ -40,7 +40,7 @@ You can maybe see that this will cause some problems:
 
 There are ways built into React and Redux to solve the first problem, but the second one requires a convention rather than another configuration to add to the system. The convention that most React/Redux developers take is to not have states and make everything a prop. This does mean that you're adding properties in the global store for particular components that no other component might care about, but the benefit is that there is no spaghetti code regarding what causes re-renders of a component.
 
-# Build
+## Build
 
 An iOS developer builds a relationship with XCode over time and they become best buddies. Same with an Android developer and Android Studio. There are many automation and tips built into these IDEs that hide some very complex, and hence fragile, build processes to get your code securely running on an embedded mobile device.
 
