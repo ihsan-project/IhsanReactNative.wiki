@@ -46,4 +46,11 @@ An iOS developer builds a relationship with XCode over time and they become best
 
 React Native CLI does its best, and it's improving, but it's still "only" a Command Line Interface, and it can't run background processes that check for updates for your Gradle system, or automatically create certificates for you in your Apple Developer account.
 
-There are competitors to the React Native CLI, such as [Expo](https://expo.io/). We chose to remain with the native CLI solution to reduce how many external systems we introduce to the bootstrap. We'll let you decide which build system you'll use, but the Ihsan Software System will be optimized to use the React Native CLI for CI/CD of the apps.
+There are competitors to the React Native CLI, such as [Expo](https://expo.io/). We chose to remain with the native CLI solution to reduce how many external systems we introduce to the bootstrap. 
+
+Here are some reasons why we chose to use the React Native CLI over Expo:
+- Expo provides a great development experience, however...
+- Expo adds a lot of extra bloat to a framework that already isn't as efficient as native development
+- Not all React Native Libraries are compatible with Expo
+
+We'll let you decide which build system you'll use, but the Ihsan Software System will be optimized to use the React Native CLI for CI/CD of the apps.
