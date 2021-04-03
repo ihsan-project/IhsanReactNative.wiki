@@ -63,7 +63,7 @@ Here are some reasons why we chose to use the React Native CLI over Expo:
 We'll let you decide which build system you'll use, but the Ihsan Software System will be optimized to use the React Native CLI for CI/CD of the apps.
 
 ## GitHub Actions
-GitHub provides a way to automate any sort of action that occurs on the repository for free using GitHub Actions. 
+GitHub provides a way to automate any sort of action that occurs on the repository for free (to an extent) using GitHub Actions. 
 Actions include staring the repo, creating an issue, adding a new engineer to the team, creating a branch, pushing code to a specific branch, creating a release, etc.
 
 You can define a `yaml` file that will listen to these sorts of actions, and then perform a list of steps defined in the job. These files should live in a specific directory of the repository: `.github/workflows/**.yaml`.
