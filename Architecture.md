@@ -34,12 +34,6 @@ So the introduction of Redux is often not necessary, especially in small/simple 
 
 Redux takes the React state/props system and attaches a global "store" to your application system that can also trigger re-renders when changed. You can attach components to this store with a `connect()` function, and that component will automatically inherit all the key-values in the Redux store as part of its props. And it, or some other component, can issue changes to this store and all the connected components will be re-rendered.
 
-You can maybe see that this will cause some problems:
-- What if I don't want every component to be re-rendered if they don't care about the particular property being updated?
-- Isn't this introducing more potential for spaghetti code, with two different systems that cause re-renders?
-
-There are ways built into React and Redux to solve the first problem, but the second one requires a convention rather than another configuration to add to the system. The convention that most React/Redux developers take is to not have states and make everything a prop. This does mean that you're adding properties in the global store for particular components that no other component might care about, but the benefit is that there is no spaghetti code regarding what causes re-renders of a component.
-
 ## Eslint + Prettier
 One of the biggest problems that decreases coding efficiency is trying to understand what code written by another engineer is doing. This becomes even more difficult when the formatting of the code isn't great.
 
