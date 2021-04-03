@@ -1,4 +1,4 @@
-# Dev dependency or not?
+## Dev dependency, or not?
 
 If any file is directly importing a specific package, it should go into the dependency array.
 For example, prettier and eslint aren't actually ever imported in any of the ts or tsx files, so they should go into the devDependency array.
@@ -9,7 +9,7 @@ Another give-away is that the Expo CLI automatically adds these libraries to Exp
 
 Finally, if all else fails, eslint will actually throw a warning in the console when you run yarn lint and it finds a package in the devDependency array that should be in the dependency array.
 
-# Mixing State and Redux
+## Mixing State and Redux
 
 All state that doesn’t provide value outside of the component should stay within the component with `useState()` hooks.
 
