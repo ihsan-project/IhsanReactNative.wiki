@@ -34,6 +34,18 @@ So the introduction of Redux is often not necessary, especially in small/simple 
 
 Redux takes the React state/props system and attaches a global "store" to your application system that can also trigger re-renders when changed. You can attach components to this store with a `connect()` function, and that component will automatically inherit all the key-values in the Redux store as part of its props. And it, or some other component, can issue changes to this store and all the connected components will be re-rendered.
 
+### Redux Sagas
+
+[Redux Sagas](https://redux-saga.js.org/) allows us to react to the side effects from Redux events, chaining and composing multiple Redux actions so that the app can do complex logic without a lot of spaghetti code made up of Promises.
+
+### Fullscreen loading and API requests
+
+Often there are actions that should pause the user from interacting with the app until the action is complete, usually these are network requests to some server that's updating or retrieving a state.
+
+Ihsan uses Redux API actions that require three actions: `<THE>_REQUEST`, `<THE>_SUCCESS`, and `<THE>_FAILURE` that is passed to each API request. These actions have a corresponding value in the `loadingReducers.ts` of `true` or `false` that will turn on and off the fullscreen loading indicator. The default function in the `api.ts` will control when to issue the right actions depending on the state of the API request.
+
+The combination of the loading reducer and the API controller gives a scalable way to handle pausing the app from any other user interactions while some critical network requests are being made.
+
 ## Eslint + Prettier
 One of the biggest problems that decreases coding efficiency is trying to understand what code written by another engineer is doing. This becomes even more difficult when the formatting of the code isn't great.
 
