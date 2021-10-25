@@ -8,9 +8,15 @@ These are what the project admin creates and sets up an AWS S3 bucket with the a
 
 ## google-service.js and GoogleService-Info.plist
 1. Create an app in the [Google Firebase Console](https://console.firebase.google.com/)
+    - Make sure the **Android Package Name** matches the package name in the following files:
+        - android/app/BUCK
+        - android/app/build.gradle next to the `applicationId`
+        - android/app/src/main/AndroidManifest.xml
+        - The android folder structure. For example, if the package name is `com.ihsanproject.client` then the folder structure should be: `android/app/src/debug/java/com/ihsanproject/client` and `android/app/src/main/java/com/ihsanproject/client/` Notice the `com/ihsanproject/client` part.
+        - All `.java` classes package name in the directories above
 1. Navigate to Settings->Project Settings and then the General tab
 1. Scroll down to **Your Apps** and create an app for Android and iOS. 
-    - Don't need to add a SHA fingerprint certificate just yet. These will be added as client developers run the `yarn android-fingerprint` and send them to the admins.
+    - Don't need to add an SHA fingerprint certificate just yet. These will be added as client developers run the `yarn android-fingerprint` and send them to the admins.
 1. Download the `google-service.js` and `GoogleService-Info.plist` files
 
 ## Config-staging.xcconfig
