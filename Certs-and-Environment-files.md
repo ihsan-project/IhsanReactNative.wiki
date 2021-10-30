@@ -9,6 +9,7 @@ These are what the project admin creates and sets up an AWS S3 bucket with the a
 ## google-service.js and GoogleService-Info.plist
 1. Create an app in the [Google Firebase Console](https://console.firebase.google.com/)
     - Make sure the **Android Package Name** matches the package name of the Android project
+    - **IMPORTANT:** Make sure that there's a value for `Support Email` or you'll get a "A non-recoverable sign in failure occurred."
 1. Navigate to Settings->Project Settings and then the General tab
 1. Scroll down to **Your Apps** and create an app for Android and iOS. 
     - Don't need to add an SHA fingerprint certificate just yet. These will be added as client developers run the `yarn android-fingerprint` and send them to the admins.
