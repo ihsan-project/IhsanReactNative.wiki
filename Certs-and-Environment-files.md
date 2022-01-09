@@ -41,3 +41,4 @@ The `GOOGLE_WEB_CLIENT_ID` can be found in the `google-service.js` in two places
 1. In the Keychain App, go to Login keychains and My Certificates section, find the installed cert. You can match them in the Apple Developer account expiration date. Or open the .cer file in a text editor and by the Cert ID shown.
 1. Dropdown the cert and select both the cert and the private key, and export 2 items as a .p12 file. Don't set a password.
 1. In Apple Developer, navigate to Profiles and create an App Store provisioning profile using the created App ID and Distribution Cert. Download that file.
+1. Navigate to the main page of Apple Developer account, go to Membership. Take the Team ID there and populate the Team ID in the iOS app created in Firebase
