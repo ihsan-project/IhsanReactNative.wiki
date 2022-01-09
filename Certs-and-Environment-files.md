@@ -43,3 +43,4 @@ The `GOOGLE_WEB_CLIENT_ID` can be found in the `google-service.js` in two places
 1. In Apple Developer, navigate to Profiles and create an App Store provisioning profile using the created App ID and Distribution Cert. Download that file.
 1. Create the AuthKey_<Key_id>.p8 file by going to [App Store Connect](https://appstoreconnect.apple.com/login), Users and Access, Keys, and Request Access. Generate an API Key with `Developer` role. This is also where you get the Issuer ID. Download the key, you may have to refresh the page.
 1. Navigate to the main page of Apple Developer account, go to Membership. Take the Team ID there and populate the Team ID in the iOS app created in Firebase
+1. In XCode, go to XCode -> Preferences. And in Account tab, sign in to your Apple ID.
