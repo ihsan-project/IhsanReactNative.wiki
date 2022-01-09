@@ -32,3 +32,12 @@ API_BASE_URL=https://<domain and host>/api/
 The `GOOGLE_WEB_CLIENT_ID` can be found in the `google-service.js` in two places:
 - The `client_id` value from the `oauth_client` where the `"client_type": 3`
 - The `client_id` value from the `services.appinvite_service.other_platform_oauth_client` where `"client_type": 3`
+
+## Apple certs
+1. Login to developer.apple.com and create a developer account
+1. Go to Identifiers and register an `App ID` that matches the iOS app bundle ID created in Firebase Console
+1. Go to Certificates and create an `Apple Distribution` certificate and download the .cer file
+1. Double click the .cer file to install it onto the Keychain.
+1. In the Keychain App, go to Login keychains and My Certificates section, find the installed cert. You can match them in the Apple Developer account expiration date. Or open the .cer file in a text editor and by the Cert ID shown.
+1. Dropdown the cert and select both the cert and the private key, and export 2 items as a .p12 file. Don't set a password.
+1. In Apple Developer, navigate to Profiles and create an App Store provisioning profile using the created App ID and Distribution Cert. Download that file.
