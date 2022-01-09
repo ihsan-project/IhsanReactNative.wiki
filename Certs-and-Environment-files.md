@@ -45,3 +45,6 @@ The `GOOGLE_WEB_CLIENT_ID` can be found in the `google-service.js` in two places
 1. Navigate to the main page of Apple Developer account, go to Membership. Take the Team ID there and populate the Team ID in the iOS app created in Firebase
 1. In XCode, go to XCode -> Preferences. And in Account tab, sign in to your Apple ID.
 1. In XCode, Choose the workspace on the right, Choose the main target, and then go to Signing & Capabilities. First un-check "Automatically manage signing", then choose the Apple ID you signed in for the Team.
+1. Setup a new App in [App Store Connect](https://appstoreconnect.apple.com/login). Make sure to use the same bundle ID as the firebase app and the certs you've created
+1. Go to App Information in the app and get the URL from "View on App Store". The last part of this will be a number that is your "App Store ID"
+1. Go to Firebase and add your App Store ID to the iOS app
