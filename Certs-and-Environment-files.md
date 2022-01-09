@@ -3,7 +3,7 @@ These are the instructions to create the files that are downloaded when running 
 These are what the project admin creates and sets up an AWS S3 bucket with the appropriate files:
 - google-services.json, goes in `android/app/google-services.json`
 - GoogleService-Info.plist, used to generate the Config-staging.xcconfig below.
-- Config-staging.xcconfig
+- Config-staging.xcconfig, TODO: Not sure where this should go and what it's for
 - .env, at the root of your application
 
 ## google-service.js and GoogleService-Info.plist
