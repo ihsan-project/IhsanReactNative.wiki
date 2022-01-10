@@ -3,7 +3,6 @@ These are the instructions to create the files that are downloaded when running 
 These are what the project admin creates and sets up an AWS S3 bucket with the appropriate files:
 - google-services.json, goes in `android/app/google-services.json`
 - GoogleService-Info.plist, goes in `ios/KhatmahReactNative/GoogleService-Info.plist`
-- Config-staging.xcconfig, TODO: Not sure where this should go and what it's for
 - .env, at the root of your application
 
 ## google-service.js and GoogleService-Info.plist
@@ -16,13 +15,6 @@ These are what the project admin creates and sets up an AWS S3 bucket with the a
 1. Download the `google-service.js` and `GoogleService-Info.plist` files
 
 For more information, you should check out the [Google Signin Authentication](https://github.com/ihsan-project/ihsan-android/wiki/Setup-Google-Signin-Authentication) section of the ihsan-android wiki.
-
-## Config-staging.xcconfig
-
-Find the value for the `REVERSED_CLIENT_ID` key in the `GoogleService-Info.plist`, then create a file named `Config-staging.xcconfig` that contains the following:
-```
-GOOGLE_SSO_REVERSE_URL=<value from GoogleService-Info.plist>
-```
 
 ## .env
 Create a `.env` that contains the following keys:
