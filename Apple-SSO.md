@@ -1,0 +1,8 @@
+- In XCode click the main target and go to `Signing & Capabilities`
+- Click `+ Capability`
+- Add `Sign in with Apple`. This will update the entitlements file which you check-in to git
+- Navigate to [Developer Portal](https://developer.apple.com/)
+- Go to Account -> Certificate, Identifiers & Profile -> Identifiers. Click on the App.
+- Scroll down to `Sign In with Apple` and click checkbox to add
+- Leave setting as `Enable as a primary App ID`
+- Click save. Your previous provisioning profiles will be invalidated. You will need to re-create them for [CI/CD](https://github.com/ihsan-project/IhsanReactNative/wiki/Certs-and-Environment-files#apple-certs).
