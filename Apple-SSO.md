@@ -6,3 +6,6 @@
 - Scroll down to `Sign In with Apple` and click checkbox to add
 - Leave setting as `Enable as a primary App ID`
 - Click save. Your previous provisioning profiles will be invalidated. You will need to re-create them for [CI/CD](https://github.com/ihsan-project/IhsanReactNative/wiki/Certs-and-Environment-files#apple-certs).
+- Go to `Keys` and create a new key. Name it "Apple SSO" and choose `Sign in with Apple`
+- Choose to configure that key and associate it with the App ID of your app
+- Continue and Register and download the private key
